@@ -12,10 +12,13 @@
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>
       <WorkToBuild>2500</WorkToBuild>
+      <Mass>20</Mass>
       <Flammability>1.0</Flammability>
     </statBases>
-    <minifiedDef />
-    <thingCategories Inherit="false" />
+    <minifiedDef>MinifiedThing</minifiedDef>    
+    <thingCategories Inherit="false">
+      <li>BuildingsProduction</li>
+    </thingCategories>
     <size>(1,1)</size>
     <costList>
       <WoodLog>300</WoodLog>

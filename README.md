@@ -1,4 +1,4 @@
-# FIXME
+# Space Savers
 
 - EN: FIXME
 - ZH: 
@@ -10,7 +10,11 @@
 
 ## What You Get
 
+- 1x1 buildings for buildings from several mods that are suitable for sticking in a gravship.
+
 ## Inspiration
+
+There's a lot of other mods like Small Furniture that do this. I'm just adding stuff that was missing for the modpack I was running.
 
 ## Requirements
 

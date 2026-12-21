@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Defs>
- <ThingDef ParentName="BenchBase" MayRequire="VanillaExpanded.VBooksE">
+ <ThingDef ParentName="BenchBase">
     <defName>VBE_WritersTableCompact</defName>
     <label>compact writers table</label>
     <description>A compact 1x1 version of the writers table. A work station with all the necessary equipment to write books.</description>
@@ -52,7 +52,8 @@
     </researchPrerequisites>
     <minifiedDef>MinifiedThing</minifiedDef>       
   </ThingDef>
-  <ThingDef ParentName="BenchBase" MayRequire="VanillaExpanded.VBooksE">
+  
+  <ThingDef ParentName="BenchBase">
     <defName>VBE_TypewritersTableCompact</defName>
     <label>compact typewriter table</label>
     <description>A compact 1x1 version of the typewriter table. A work station with all the necessary equipment to write books. This station is equipped with a typewriter which speeds up the work significantly, but does require connection to power.</description>

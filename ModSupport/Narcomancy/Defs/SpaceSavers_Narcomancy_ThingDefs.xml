@@ -56,6 +56,9 @@
     <researchPrerequisites>
       <li>NAR_CompoundNarcomancy</li>
     </researchPrerequisites>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
     <minifiedDef>MinifiedThing</minifiedDef>       
   </ThingDef>
 </Defs>

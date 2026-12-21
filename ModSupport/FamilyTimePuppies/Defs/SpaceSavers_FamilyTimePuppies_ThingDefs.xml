@@ -39,6 +39,7 @@
       <WorkToBuild>1800</WorkToBuild>
       <MaxHitPoints>150</MaxHitPoints>
       <Flammability>1.0</Flammability>
+      <Mass>20</Mass>      
       <Beauty>2</Beauty>
     </statBases>
     <hasInteractionCell>true</hasInteractionCell>
@@ -50,6 +51,9 @@
     <building>
       <destroySound>BuildingDestroyed_Wood_Medium</destroySound>
     </building>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
     <minifiedDef>MinifiedThing</minifiedDef>    
   </ThingDef>
  
