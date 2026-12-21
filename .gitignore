@@ -5,3 +5,14 @@
 /Source/obj/**
 README.md.bbcode
 *.dds.zstd
+Textures/Things/Building/RuneForge.png
+Textures/Things/Building/Muse/resonance_smelter_v2_east.png
+Textures/Things/Building/Muse/resonance_smelter_v2_north.png
+Textures/Things/Building/Muse/resonance_smelter_v2_south.png
+Textures/Things/Building/Muse/resonance_smelter_v2_west.png
+Textures/Things/Building/Production/MO_ManaCrucible_east.png
+Textures/Things/Building/Production/MO_ManaCrucible_eastm.png
+Textures/Things/Building/Production/MO_ManaCrucible_north.png
+Textures/Things/Building/Production/MO_ManaCrucible_northm.png
+Textures/Things/Building/Production/MO_ManaCrucible_south.png
+Textures/Things/Building/Production/MO_ManaCrucible_southm.png
