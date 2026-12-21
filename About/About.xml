@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+  <name>[OMW] Space Savers</name>
+  <packageId>oldmanwhistler.SpaceSavers</packageId>
+  <author>oldmanwhistler</author>
+  <description>Smaller buildings to fit on to Odyssey gravships.
+</description>
+  <supportedVersions>
+    <li>1.7</li>    
+  </supportedVersions>
+  <loadAfter>
+    <li>ebsg.framework</li>
+    <li>lts.I</li>
+    <li>Misakabob.relicweapons</li>
+    <li>JoeOwnage.HunterphageEquip</li>
+    <li>JellyCreative.IsekaiLeveling</li>
+    <li>JellyCreative.AManaOdyssey</li>
+    <li>barkletz.museweaver</li>
+    <li>VanillaExpanded.VBooksE</li>
+    <li>highfiddle.familytimepuppies</li>
+  </loadAfter>    
+</ModMetaData>

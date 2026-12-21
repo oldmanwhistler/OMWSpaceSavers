@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RE_RuneForgeCompact</defName>
+    <label>compact rune forge</label>
+    <description>A compact version of the ancient forge suffused with residual arcane energy. Craftsmen who understand its secrets can inscribe weapons with runic enchantments — passive blessings that empower whoever wields the blade.</description>
+    <thingClass>RelicWeapons.Building_RuneForge</thingClass>
+    <graphicData>
+      <texPath>Things/Building/RuneForge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <blockWind>false</blockWind>
+    <fillPercent>0.5</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.2</staticSunShadowHeight>
+    <designationCategory>Production</designationCategory>
+    <uiIconScale>0.75</uiIconScale>
+    <uiOrder>2101</uiOrder>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <Gold>5</Gold>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <minifiedDef>MinifiedThing</minifiedDef>       
+  </ThingDef>
+</Defs>

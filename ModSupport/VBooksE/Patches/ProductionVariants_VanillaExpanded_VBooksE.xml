@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef/recipeUsers[li="VBE_WritersTable"]</xpath>
+    <value>
+      <li>VBE_WritersTableCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorkGiverDef/fixedBillGiverDefs[li="VBE_WritersTable"]</xpath>
+    <value>
+      <li>VBE_WritersTableCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef/recipeUsers[li="VBE_TypewritersTable"]</xpath>
+    <value>
+      <li>VBE_TypewritersTableCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef/recipeMaker/recipeUsers[li="VBE_TypewritersTable"]</xpath>
+    <value>
+      <li>VBE_TypewritersTableCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorkGiverDef/fixedBillGiverDefs[li="VBE_TypewritersTable"]</xpath>
+    <value>
+      <li>VBE_TypewritersTableCompact</li>
+    </value>
+  </Operation>
+</Patch>

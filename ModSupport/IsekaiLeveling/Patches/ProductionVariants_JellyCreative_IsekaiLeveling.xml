@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef/recipeUsers[li="Isekai_Forge"]</xpath>
+    <value>
+      <li>Isekai_ForgeCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorkGiverDef/fixedBillGiverDefs[li="Isekai_Forge"]</xpath>
+    <value>
+      <li>Isekai_ForgeCompact</li>
+    </value>
+  </Operation>
+</Patch>

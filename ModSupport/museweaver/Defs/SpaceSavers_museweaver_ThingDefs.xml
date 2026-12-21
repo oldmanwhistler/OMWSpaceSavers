@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>Muse_ResonanceSmelterCompact</defName>
+    <label>compact resonance smelter</label>
+    <description>A compact 1x1 version of the resonance smelter. A workbench where mature Muses use resonance to combine silver and muse silk into lunarium.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <!-- original texture is a square so we can just use it -->
+      <texPath>Things/Building/Muse/resonance_smelter_v2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <allowFlip>false</allowFlip>
+    </graphicData>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>3000</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkTableWorkSpeedFactor>1</WorkTableWorkSpeedFactor>
+    </statBases>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <designationCategory>Production</designationCategory>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <recipes>
+      <li>Muse_MakeMetal</li>
+    </recipes>
+    <minifiedDef>MinifiedThing</minifiedDef>       
+  </ThingDef>
+</Defs>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>FTP_PuppyWardrobeCompact</defName>
+    <label>compact puppy wardrobe</label>
+    <description>A compact 1x1 version of the puppy wardrobe. A sewing table and a little costume rack, just for puppies. Craft costumes and dress your puppies up: each costume changes how a puppy looks and gives her (and whoever carries her) special bonuses.\n\nSelect the wardrobe and click "Dress up puppies" to open it.</description>
+    <thingClass>FamilyTimePuppies.Building_PuppyWardrobe</thingClass>
+    <graphicData>
+      <texPath>Things/Building/SpaceSavers/FTP_PuppyWardrobeCompact</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.9</uiIconScale>
+    <rotatable>true</rotatable>
+    <size>(1,1)</size>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <useHitPoints>true</useHitPoints>
+    <costStuffCount>60</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costList>
+      <Cloth>25</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>1800</WorkToBuild>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2420</uiOrder>
+    <surfaceType>Item</surfaceType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <building>
+      <destroySound>BuildingDestroyed_Wood_Medium</destroySound>
+    </building>
+    <minifiedDef>MinifiedThing</minifiedDef>    
+  </ThingDef>
+ 
+</Defs>

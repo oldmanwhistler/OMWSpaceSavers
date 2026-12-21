@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef/recipeUsers[li="MO_ManaCrucible"]</xpath>
+    <value>
+      <li>MO_ManaCrucibleCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef/recipeMaker/recipeUsers[li="MO_ManaCrucible"]</xpath>
+    <value>
+      <li>MO_ManaCrucibleCompact</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorkGiverDef/fixedBillGiverDefs[li="MO_ManaCrucible"]</xpath>
+    <value>
+      <li>MO_ManaCrucibleCompact</li>
+    </value>
+  </Operation>
+</Patch>

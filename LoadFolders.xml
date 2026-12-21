@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li IfModActive="lts.I,ebsg.framework">ModSupport/IntegratedImplants</li>
+    <li IfModActive="Misakabob.relicweapons">ModSupport/RelicWeapons</li>
+    <li IfModActive="JoeOwnage.HunterphageEquip">ModSupport/HunterphageEquip</li>
+    <li IfModActive="JellyCreative.IsekaiLeveling">ModSupport/IsekaiLeveling</li>
+    <li IfModActive="JellyCreative.AManaOdyssey">ModSupport/AManaOdyssey</li>
+    <li IfModActive="barkletz.museweaver">ModSupport/museweaver</li>
+    <li IfModActive="VanillaExpanded.VBooksE">ModSupport/VBooksE</li>
+    <li IfModActive="highfiddle.familytimepuppies">ModSupport/FamilyTimePuppies</li>    
+  </v1.7>
+</loadFolders>
